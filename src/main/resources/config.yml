@@ -1,0 +1,49 @@
+# Default language for players who have not chosen one, and for the console.
+# Available: tr, en, de, es, fr, ru, pt, zh
+default-language: en
+
+# Maximum number of bots alive at the same time.
+max-bots: 50
+
+bot:
+  # Which mob the bots are. One of: ZOMBIE, HUSK, SKELETON, WITHER_SKELETON.
+  type: ZOMBIE
+  # Item every bot holds in its main hand (a Bukkit material name, or NONE).
+  weapon: IRON_SWORD
+  # Armor set: NONE, LEATHER, CHAINMAIL, IRON, DIAMOND or NETHERITE.
+  armor: NONE
+  # Walking speed multiplier.
+  speed: 1.0
+  # How close (in blocks) a bot must be to hit its target.
+  attack-range: 2.6
+  # Ticks between two hits (20 ticks = 1 second).
+  attack-interval-ticks: 12
+  # Followers stop when they are this close to the player they follow.
+  follow-distance: 3.0
+  # Whether bots drop their items and experience when they die.
+  drop-items: false
+
+# A bot starts attacking a player who hits it.
+revenge-mode: true
+# Whether bots that are in a formation or on a march also take revenge.
+revenge-in-formation: false
+
+# Idle bots automatically attack the nearest survival/adventure player.
+auto-target:
+  enabled: false
+  radius: 16.0
+
+formation:
+  # How far in front of you the formation is placed (blocks).
+  front-offset: 3.0
+  # Distance between bots for the built-in shapes (blocks).
+  spacing: 2.0
+  # A bot that cannot reach its slot is teleported there after this many
+  # seconds. 0 turns this off.
+  teleport-after-seconds: 20
+
+march:
+  # How fast the army advances (blocks per second).
+  speed: 2.5
+  # The army waits if a bot is further than this from its slot (blocks).
+  max-lag: 6.0
